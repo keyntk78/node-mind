@@ -1,0 +1,5 @@
+#!/usr/bin/env sh
+
+# Pre-commit chỉ check lint/format staged files.
+# Tạm thời không chạy test trước commit.
+pnpm lint-staged
