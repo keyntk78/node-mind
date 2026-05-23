@@ -1,6 +1,7 @@
 {
   "name": "mind",
   "version": "1.0.0",
+  "private": true,
   "description": "Node Mind là scaffold cho một workspace ghi chú, tri thức dạng node và AI-assisted.",
   "scripts": {
     "format": "prettier --write .",
